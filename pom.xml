@@ -82,8 +82,6 @@
                         <argument>--main-jar</argument>
                         <argument>${project.artifactId}.jar</argument>
                         <argument>--win-dir-chooser</argument>
-                        <argument>--icon</argument>
-                        <argument>bookshelf.ico</argument>
                     </arguments>
                 </configuration>
             </plugin>
